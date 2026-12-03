@@ -34,7 +34,7 @@ importers:
         version: 2.1.1
       tailwind-merge:
         specifier: ^3.5.0
-        version: 3.7.2
+        version: 3.7.3
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.8
@@ -2204,8 +2204,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  tailwind-merge@3.7.2:
-    resolution: {integrity: sha512-iChEpEKqfjoBSXyv5GskXgJ6KaXqRyeOTpnP2U+Kjj2JPEAp2w5VKaHtV2VziHdOvFJXnEpV0rTh/uMsZxBAgg==}
+  tailwind-merge@3.7.3:
+    resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -2983,7 +2983,7 @@ snapshots:
       remark-lint-unordered-list-marker-style: 4.0.1
       satteri: 0.9.5
       shiki: 4.6.0
-      tailwind-merge: 3.7.2
+      tailwind-merge: 3.7.3
       unified: 11.0.5
       vfile: 6.0.3
       yaml: 2.9.1
@@ -5257,7 +5257,7 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.1
 
-  tailwind-merge@3.7.2: {}
+  tailwind-merge@3.7.3: {}
 
   tailwindcss@4.3.5: {}
 
