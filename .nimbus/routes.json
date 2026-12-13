@@ -24,6 +24,7 @@
     "/features/pwa",
     "/features/send-to-ereader",
     "/features/shelves",
+    "/links",
     "/storage",
     "/storage/cloudflare-r2",
     "/storage/local",
